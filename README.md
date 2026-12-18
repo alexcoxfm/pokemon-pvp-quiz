@@ -74,3 +74,7 @@ PVPoke's gamemaster includes a `formats` array listing currently featured cups. 
 - Pokemon data and rankings from [PVPoke](https://pvpoke.com) — open source Pokemon GO PVP resource
 - Pokemon artwork from [PokeAPI](https://pokeapi.co) — open source Pokemon API
 - Pokemon is a trademark of The Pokemon Company. This app is not affiliated with or endorsed by The Pokemon Company, Niantic, or Nintendo.
+
+## License
+
+The app's code is under the [MIT License](LICENSE). That covers only the code in this repo: Pokemon data, rankings and artwork come from PvPoke and PokeAPI under their own terms.
